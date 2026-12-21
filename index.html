@@ -9,7 +9,6 @@
   <meta name="description" content="Join Physics Room—a free AI-powered physics study room for O-Level, A-Level, and University students. Solve equations, take auto-graded quizzes, and chat globally.">
   <meta name="keywords" content="Physics Room, AI physics tutor, online physics study room, university physics help, O-level physics, A-level physics">
   <meta name="robots" content="index, follow">
-  <link rel="canonical" id="canonical-link" href="">
 
   <!-- Social Media & Link Preview Tags -->
   <meta property="og:title" content="Physics Room | Global AI Physics Tutor & Study Hub">
@@ -18,52 +17,78 @@
 
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
-    html, body {
-      width: 100%;
-      height: 100dvh;
-      overflow: hidden;
+    body {
+      min-height: 100dvh;
       background-color: #000000;
-      font-family: system-ui, -apple-system, sans-serif;
       color: #ffffff;
+      font-family: system-ui, -apple-system, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 24px;
     }
-    .seo-header {
-      position: absolute;
-      left: -9999px;
-      top: auto;
-      width: 1px;
-      height: 1px;
-      overflow: hidden;
-    }
-    iframe {
+    .card {
+      max-width: 520px;
       width: 100%;
-      height: 100dvh;
-      border: none;
-      display: block;
-      background-color: #000000;
+      border: 1px solid #262626;
+      border-radius: 16px;
+      padding: 36px 24px;
+      background-color: #0a0a0a;
     }
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 12px;
+      letter-spacing: -0.5px;
+    }
+    p {
+      color: #cccccc;
+      font-size: 1rem;
+      line-height: 1.5;
+      margin-bottom: 24px;
+    }
+    .features {
+      text-align: left;
+      margin: 0 auto 28px auto;
+      display: inline-block;
+      color: #e5e5e5;
+      font-size: 0.95rem;
+      line-height: 1.8;
+    }
+    .launch-btn {
+      display: inline-block;
+      width: 100%;
+      padding: 16px 24px;
+      background-color: #ffffff;
+      color: #000000;
+      font-weight: 700;
+      font-size: 1.05rem;
+      text-decoration: none;
+      border-radius: 10px;
+      transition: opacity 0.2s;
+    }
+    .launch-btn:active { opacity: 0.85; }
   </style>
 </head>
 <body>
-  <!-- Accessible semantic header for search engines and screen readers -->
-  <header class="seo-header">
-    <h1>Physics Room - Global AI Physics Study Room</h1>
-    <p>Interactive physics problem solver, LaTeX equation support, auto-graded practice tests, and global student chat room for O-Level, A-Level, and university students.</p>
-  </header>
+  <main class="card">
+    <h1>Physics Room</h1>
+    <p>Global AI-powered physics tutor and study hub for O-Level, A-Level, and University students.</p>
+    
+    <div class="features">
+      • Step-by-step AI physics problem solving<br>
+      • Full LaTeX equation formatting<br>
+      • Auto-graded practice tests &amp; quizzes<br>
+      • Global student discussion room
+    </div>
 
-  <!-- Full-screen embed of your live Physics Room app -->
-  <iframe 
-    id="physics-room-frame"
-    src="" 
-    title="Physics Room"
-    loading="eager"
-    allow="camera; microphone; clipboard-read; clipboard-write">
-  </iframe>
+    <a id="launch-link" class="launch-btn" href="#">Enter Physics Room &rarr;</a>
+  </main>
 
   <script>
-    const siteUrl = "https://" + "kaihavertzzzz129-droid" + ".github.io/";
-    const appUrl = "https://" + "university-physics-" + ".streamlit.app/?embed=true";
-    document.getElementById("canonical-link").href = siteUrl;
-    document.getElementById("physics-room-frame").src = appUrl;
+    const appUrl = "https://" + "university-physics-" + ".streamlit.app";
+    document.getElementById("launch-link").href = appUrl;
   </script>
 </body>
 </html>
