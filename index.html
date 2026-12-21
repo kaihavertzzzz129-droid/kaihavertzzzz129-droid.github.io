@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
   <!-- Independent Brand Name & Google Search Snippet -->
   <title>Physics Room | Global AI Physics Tutor & Study Hub</title>
@@ -35,6 +35,7 @@
     html, body {
       width: 100%;
       height: 100dvh;
+      overflow: hidden;
       background-color: #000000;
       font-family: system-ui, -apple-system, sans-serif;
       color: #ffffff;
@@ -65,12 +66,10 @@
 
   <!-- Full-screen embed of your live Streamlit app -->
   <iframe 
-  src="https://university-physics-.streamlit.app/?embedded=true"
-    
+    src="https://streamlit.app" 
     title="Physics Room"
     loading="eager"
-    allow="camera; microphone; clipboard-read; clipboard-write"
-    sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-downloads">
+    allow="camera; microphone; clipboard-read; clipboard-write">
   </iframe>
 </body>
 </html>
